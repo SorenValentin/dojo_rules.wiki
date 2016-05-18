@@ -6,5 +6,6 @@ All members should read the rules
 
 https://github.com/deadlyvipers
 
+[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
 
 Our "README.md" file on the master branch of our "dojo_rules" repository isn't very helpful. Update "README.md" to mention that "All members should read the rules".
