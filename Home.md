@@ -5,3 +5,6 @@ All members should read the rules
 [link](https://github.com/deadlyvipers)
 
 https://github.com/deadlyvipers
+
+
+Our "README.md" file on the master branch of our "dojo_rules" repository isn't very helpful. Update "README.md" to mention that "All members should read the rules".
